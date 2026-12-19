@@ -1,0 +1,46 @@
+{
+  "$comment": "Diisi dari Jira Project Discovery (Phase 03). Setiap nilai diberi asal: discovered (dari tool MCP) atau user-provided. Jangan diisi dengan tebakan.",
+  "config_version": 1,
+  "captured_at": "<ISO-8601>",
+  "site": {
+    "name": "<nama site>",
+    "url": "<https://example.atlassian.net>",
+    "resource_id": "<id resource / cloud id bila dikembalikan tool>",
+    "source": "discovered"
+  },
+  "project": {
+    "key": "<PROJECT KEY>",
+    "name": "<nama project>",
+    "style": "<company-managed | team-managed | unknown>",
+    "confirmed_by_user": false,
+    "source": "discovered"
+  },
+  "issue_types": {
+    "epic_level": { "name": "<Epic>", "id": "<id>", "hierarchy_level": 1, "source": "discovered" },
+    "standard_level": { "name": "<Story | Task>", "id": "<id>", "hierarchy_level": 0, "source": "discovered" },
+    "subtask_level": { "name": "<Sub-task | Subtask>", "id": "<id>", "hierarchy_level": -1, "source": "discovered" }
+  },
+  "required_fields": {
+    "<issue type name>": ["summary", "<field lain>"]
+  },
+  "custom_fields": [
+    { "name": "<Acceptance Criteria>", "id": "<customfield_xxxxx>", "type": "<text | select | ...>", "allowed_values": [], "source": "discovered" }
+  ],
+  "components": [],
+  "priorities": [],
+  "versions": [],
+  "issue_link_types": [],
+  "capabilities": {
+    "C1_sites": { "available": false, "tool": null },
+    "C2_projects": { "available": false, "tool": null },
+    "C3_metadata": { "available": false, "tool": null },
+    "C4_search": { "available": false, "tool": null },
+    "C5_create": { "available": false, "tool": null },
+    "C6_read": { "available": false, "tool": null },
+    "C7_link": { "available": false, "tool": null },
+    "C8_transition": { "available": false, "tool": null },
+    "C9_edit": { "available": false, "tool": null },
+    "C10_user": { "available": false, "tool": null }
+  },
+  "limitations": []
+}

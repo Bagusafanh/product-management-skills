@@ -1,0 +1,15 @@
+{
+  "currentVersion": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-30",
+      "title": "Starter example",
+      "changes": [
+        "Added a local sidebar with two example flows and repeatable demo scenarios.",
+        "Added reset, preview sizes, and informational version history.",
+        "Kept presentation tools outside the deployable prototype."
+      ]
+    }
+  ]
+}

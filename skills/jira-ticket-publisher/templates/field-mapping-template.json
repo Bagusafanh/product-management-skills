@@ -1,0 +1,31 @@
+{
+  "$comment": "Mapping per project (Phase 04). Termasuk dalam plan hash: perubahan apa pun membatalkan approval.",
+  "mapping_version": 1,
+  "project_key": "<PROJECT KEY>",
+  "source_key_label_pattern": "jtp-<project-id>-<ticket-ref>",
+  "issue_type_by_level": {
+    "Epic": "<nama issue type level Epic>",
+    "Story": "<nama issue type level standar>",
+    "Sub-task": "<nama issue type level subtask>"
+  },
+  "fields": [
+    { "source": "Ticket Ref", "target": "labels", "rule": "label source_key + baris Source di Description" },
+    { "source": "Summary", "target": "summary", "rule": "apa adanya" },
+    { "source": "Issue Type", "target": "issuetype", "rule": "issue_type_by_level" },
+    { "source": "Parent Ref", "target": "parent", "rule": "issue key Jira hasil create/resolve" },
+    { "source": "User Story", "target": "description", "rule": "section User Story" },
+    { "source": "Acceptance Criteria", "target": "<customfield_xxxxx | description>", "rule": "custom field bila ada, selain itu section Acceptance Criteria" },
+    { "source": "Description / Checklist / Notes", "target": "description", "rule": "section masing-masing" },
+    { "source": "Role", "target": "<components | labels | customfield_xxxxx | summary-prefix>", "rule": "strategi role yang disetujui" },
+    { "source": "Links", "target": "description", "rule": "section Traceability" },
+    { "source": "Depends On", "target": "<issue link | description>", "rule": "link tipe <Blocks> bila tersedia" },
+    { "source": "Priority", "target": "priority", "rule": "High/Medium/Low -> nama priority project", "value_map": { "High": "<nama>", "Medium": "<nama>", "Low": "<nama>" } },
+    { "source": "Labels", "target": "labels", "rule": "spasi -> '-'" },
+    { "source": "Platform", "target": "labels", "rule": "platform-<web|app|cms>" },
+    { "source": "Status", "target": null, "rule": "tidak diset saat create; transisi hanya dengan approval terpisah" },
+    { "source": "Release", "target": "<fixVersions | labels>", "rule": "hanya versi yang sudah ada" }
+  ],
+  "not_sent": ["assignee", "story points", "sprint", "estimate"],
+  "role_strategy": "<summary-prefix+label | component | custom-field>",
+  "approved_by_user": false
+}

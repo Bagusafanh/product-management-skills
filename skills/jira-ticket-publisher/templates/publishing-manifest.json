@@ -1,0 +1,50 @@
+{
+  "$comment": "Manifest mesin (Phase 09-11). Disimpan sebagai <PROJECT-ID>-JIRA-PUBLISH-MANIFEST.json di folder dokumen tiket. Dipakai untuk duplicate check, audit, VERIFY, dan RESUME. Jangan simpan token/credential.",
+  "manifest_version": 1,
+  "project_id": "<PROJECT-ID>",
+  "source": {
+    "file": "<PROJECT-ID>-TICKETS_v0.1.md",
+    "version": "v0.1",
+    "content_sha256": "<sha256 isi tiket ternormalisasi>"
+  },
+  "jira": {
+    "site_url": "<https://example.atlassian.net>",
+    "project_key": "<PROJECT KEY>"
+  },
+  "mapping_sha256": "<sha256 field mapping>",
+  "runs": [
+    {
+      "run_id": "<YYYYMMDD-HHMMSS>",
+      "mode": "PUBLISH",
+      "plan_hash": "<plan hash>",
+      "approval": {
+        "at": "<ISO-8601>",
+        "choice": "1 | 2",
+        "quote": "<kutipan singkat jawaban user>",
+        "approved_refs": ["EP-01", "ST-01"]
+      },
+      "started_at": "<ISO-8601>",
+      "finished_at": "<ISO-8601 | null>",
+      "status": "in_progress | completed | partial | stopped"
+    }
+  ],
+  "tickets": [
+    {
+      "ref": "EP-01",
+      "type": "Epic",
+      "parent_ref": null,
+      "source_key": "jtp-<project-id>-ep-01",
+      "summary": "<summary>",
+      "planned_action": "CREATE | EXISTS | CONFLICT | SKIP | BLOCKED",
+      "result": "created | existing | created_ambiguous_resolved | skipped | skipped_parent_failed | failed | conflict | unknown | pending",
+      "jira_key": null,
+      "jira_url": null,
+      "links_created": [],
+      "transition": null,
+      "verification": "verified | verified_with_warnings | not_verified | unreadable | pending",
+      "verification_notes": [],
+      "error": null,
+      "updated_at": "<ISO-8601>"
+    }
+  ]
+}

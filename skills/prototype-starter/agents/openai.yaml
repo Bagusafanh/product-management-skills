@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prototype Starter"
+  short_description: "Create consistent prototypes across projects"
+  default_prompt: "Use $prototype-starter to build a prototype from my brief with the standard local sidebar and changelog."

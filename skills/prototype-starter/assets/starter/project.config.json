@@ -1,0 +1,30 @@
+{
+  "title": "Your project prototype",
+  "description": "Choose a flow, then a scenario to explore the experience.",
+  "prototypeUrl": "/prototype/",
+  "flows": [
+    {
+      "id": "guided",
+      "name": "Guided flow",
+      "description": "A step-by-step experience.",
+      "scenarios": [
+        {"id": "new", "name": "New visitor", "description": "Start from the beginning."},
+        {"id": "returning", "name": "Returning visitor", "description": "Resume with saved sample details."},
+        {"id": "loading", "name": "Loading", "description": "Show the waiting state."},
+        {"id": "success", "name": "Success", "description": "Show a completed request."},
+        {"id": "error", "name": "Error and recovery", "description": "Try again after a simulated failure."}
+      ]
+    },
+    {
+      "id": "direct",
+      "name": "Direct flow",
+      "description": "Enter details on one screen.",
+      "scenarios": [
+        {"id": "new", "name": "New visitor", "description": "Start with an empty form."},
+        {"id": "returning", "name": "Returning visitor", "description": "Use prefilled sample details."},
+        {"id": "success", "name": "Success", "description": "Show a completed request."},
+        {"id": "error", "name": "Error and recovery", "description": "Try again after a simulated failure."}
+      ]
+    }
+  ]
+}
