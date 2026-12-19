@@ -1,8 +1,6 @@
 # Product Management Skills
 
-> **English summary:** Nine open-source Agent Skills that take a digital product from business requirements to UAT: URS → PRD → design handover → prototype → prototype handback → GA4/GTM tracking plan → Epic/Story/Subtask tickets → Jira publishing via Atlassian MCP → UAT test cases with systematic negative scenarios. Each skill consumes the previous skill's output, and IDs stay traceable end to end. Skill instructions are written in **Bahasa Indonesia** (with standard English PM/engineering terms).
-
-Kumpulan **9 Agent Skill** untuk Product Manager, Designer, dan QA: dari discovery kebutuhan bisnis sampai test case UAT. Setiap skill memakai output skill sebelumnya, sehingga ID tetap terhubung dari awal sampai akhir:
+Nine open-source **Agent Skills** for Product Managers, Designers, and QA that take a digital product from business requirements to UAT. Each skill consumes the previous skill's output, so IDs stay traceable end to end:
 
 ```text
 UR → PR/BR → SCR/ELM → EV → Story → Jira issue → TC
@@ -10,94 +8,96 @@ UR → PR/BR → SCR/ELM → EV → Story → Jira issue → TC
 
 ![Workflow](docs/workflow.png)
 
-## Daftar skill
+> **Language note:** The skill instructions and generated documents are written in **Bahasa Indonesia**, with standard English PM and engineering terms (PRD, Acceptance Criteria, Given-When-Then, dataLayer, Epic/Story/Subtask). The workflow, ID scheme, validators, and file formats work for any team; translating the `SKILL.md` and `references/` files is the main step to localize them.
 
-| # | Skill | Dijalankan oleh | Input | Output |
+## Skills
+
+| # | Skill | Run by | Input | Output |
 |---|---|---|---|---|
-| 1 | [`urs-writer-docs`](skills/urs-writer-docs) | PM | Kebutuhan bisnis (discovery) | URS `.md` + `.docx` |
-| 2 | [`prd-writer-docs`](skills/prd-writer-docs) | PM | URS | PRD `.md` + `.docx` (flowchart Mermaid, PR/BR-ID, AC Given-When-Then), Project Summary |
-| 3 | [`handover-design-prototype`](skills/handover-design-prototype) | PM | URS + PRD | `HANDOVER.md` + `PROTOTYPE-PROMPT.md` untuk tim Design |
-| 4 | [`prototype-starter`](skills/prototype-starter) | Designer | Handover | Prototype HTML dengan shell presentasi (flow, skenario demo, reset, changelog) |
-| 5 | [`check-prototype-review`](skills/check-prototype-review) | Designer | Kode prototype (+ Handover) | `PROTOTYPE-HANDBACK.md` (layar, interaksi ber-ELM-ID, states, design findings) |
-| 6 | [`tracking-plan-docs`](skills/tracking-plan-docs) | PM | Handback + PRD | Tracking plan GA4/GTM `.md` + `.xlsx` (event, parameter, dataLayer, konfigurasi GTM) |
+| 1 | [`urs-writer-docs`](skills/urs-writer-docs) | PM | Business needs (guided discovery) | URS `.md` + `.docx` |
+| 2 | [`prd-writer-docs`](skills/prd-writer-docs) | PM | URS | PRD `.md` + `.docx` (Mermaid flowcharts, PR/BR IDs, Given-When-Then AC), Project Summary |
+| 3 | [`handover-design-prototype`](skills/handover-design-prototype) | PM | URS + PRD | `HANDOVER.md` + `PROTOTYPE-PROMPT.md` for the design team |
+| 4 | [`prototype-starter`](skills/prototype-starter) | Designer | Handover | HTML prototype inside a presentation shell (flows, demo scenarios, reset, changelog) |
+| 5 | [`check-prototype-review`](skills/check-prototype-review) | Designer | Prototype code (+ Handover) | `PROTOTYPE-HANDBACK.md` (screens, interactions with ELM IDs, states, design findings) |
+| 6 | [`tracking-plan-docs`](skills/tracking-plan-docs) | PM | Handback + PRD | GA4/GTM tracking plan `.md` + `.xlsx` (events, parameters, dataLayer spec, GTM tags/triggers/variables) |
 | 7 | [`ticket-breakdown-docs`](skills/ticket-breakdown-docs) | PM | PRD (+ Handback, tracking plan) | Epic → Story → Subtask `.md` + `.csv` + `.xlsx` |
-| 8 | [`uat-testcase-docs`](skills/uat-testcase-docs) | PM / QA | PRD + kode prototype (+ Handback, tiket, tracking) | Form UAT `.xlsx`: analisis per flow, Negative Matrix 11 kategori, Gap Perilaku, rekap hasil |
-| 9 | [`jira-ticket-publisher`](skills/jira-ticket-publisher) | PM | Tiket dari skill 7 | Issue Jira via Atlassian MCP (dry run → approval → publish → verify), report + manifest |
+| 8 | [`uat-testcase-docs`](skills/uat-testcase-docs) | PM / QA | PRD + prototype code (+ Handback, tickets, tracking plan) | UAT form `.xlsx`: per-flow analysis, 11-category Negative Matrix, behavior gaps, results recap |
+| 9 | [`jira-ticket-publisher`](skills/jira-ticket-publisher) | PM | Tickets from skill 7 | Jira issues via Atlassian MCP (dry run → approval → publish → verify), report + manifest |
 
-Nomor mengikuti urutan pembuatan skill. Urutan pakainya: 1 → 7, lalu 9, lalu 8 (test case disusun saat development).
+Numbers follow the order the skills were built. In practice you run 1 → 7, then 9, then 8 (test cases are written during development).
 
-## Contoh output
+## Example output
 
-Ingin melihat hasilnya dulu? Folder [`examples/`](examples) berisi satu inisiatif fiktif (**Program Reward Poin**) yang dijalankan lewat ke-9 skill: URS dan PRD (`.md` + `.docx`), handover, prototype yang bisa dijalankan, handback, tracking plan (`.md` + `.xlsx`), tiket (`.md` + `.xlsx` + `.csv`), UAT (`.md` + `.xlsx`), serta contoh laporan publish Jira (simulasi).
+Want to see the results first? The [`examples/`](examples) folder contains one fictional initiative (**Program Reward Poin**, a points-for-vouchers loyalty feature) run through all nine skills: URS and PRD (`.md` + `.docx`), handover, a runnable prototype, handback, tracking plan (`.md` + `.xlsx`), tickets (`.md` + `.xlsx` + `.csv`), UAT (`.md` + `.xlsx`), and a simulated Jira publish report.
 
-[![Contoh layar prototype](examples/program-reward-poin/04-prototype/screenshots/prototype-screens.png)](examples)
+[![Prototype screens from the example](examples/program-reward-poin/04-prototype/screenshots/prototype-screens.png)](examples)
 
-## Instalasi
+## Installation
 
-Unduh paket `.skill` dari halaman **Releases**, atau buat ZIP dari folder `skills/<nama-skill>` (folder skill berada di root ZIP).
+Download the `.skill` packages from the **Releases** page, or zip a `skills/<skill-name>` folder yourself (the skill folder must sit at the root of the zip).
 
-| Lingkungan | Cara |
+| Environment | How |
 |---|---|
-| **Claude (web / desktop / mobile)** | Customize → Skills → **+** → Create skill → **Upload a skill** → pilih file `.skill`/`.zip`. Ulangi untuk setiap skill. Skill tersimpan di akun dan bisa dipakai di perangkat lain yang login dengan akun yang sama. Fitur code execution/file creation harus aktif |
-| **Claude Code** | Salin folder skill ke `~/.claude/skills/` (semua project) atau `.claude/skills/` di repo project |
-| **Agen lain yang mendukung format Agent Skill (`SKILL.md`)** | Ikuti cara pemasangan skill di platform tersebut. Dukungan script dan file bisa berbeda per platform |
+| **Claude (web / desktop / mobile)** | Customize → Skills → **+** → Create skill → **Upload a skill** → choose the `.skill`/`.zip` file. Repeat for each skill. Skills are saved to your account and available on every device signed in to it. Code execution / file creation must be enabled |
+| **Claude Code** | Copy the skill folder to `~/.claude/skills/` (all projects) or `.claude/skills/` in a project repo |
+| **Other agents that support the Agent Skill format (`SKILL.md`)** | Follow that platform's skill installation steps. Script and file support may vary |
 
-Panggil skill dengan nama (`/prd-writer-docs`) atau cukup dengan permintaan biasa ("buatkan PRD dari URS ini").
+Invoke a skill by name (`/prd-writer-docs`) or with a plain request ("create a PRD from this URS").
 
-## Prasyarat
+## Requirements
 
-| Kebutuhan | Dipakai oleh |
+| Requirement | Used by |
 |---|---|
-| Python 3.9+ dengan `python-docx`, `openpyxl` (opsional `Pillow`) | Script pembuat `.docx`/`.xlsx` dan validator |
+| Python 3.9+ with `python-docx`, `openpyxl` (optional `Pillow`) | `.docx`/`.xlsx` builders and validators |
 | `pandoc` | `urs-writer-docs` (.docx) |
-| `@mermaid-js/mermaid-cli` (opsional) | Gambar flowchart di `.docx` PRD; tanpa ini diagram tetap ditulis sebagai teks Mermaid |
-| Node.js ≥ 22 | `prototype-starter` (server lokal & tes) |
-| Atlassian MCP / connector terautentikasi | `jira-ticket-publisher` (tanpa ini skill berhenti sebelum write dan menawarkan import CSV) |
+| `@mermaid-js/mermaid-cli` (optional) | Flowchart images in the PRD `.docx`; without it diagrams stay as Mermaid text |
+| Node.js ≥ 22 | `prototype-starter` (local server and tests) |
+| Authenticated Atlassian MCP / connector | `jira-ticket-publisher` (without it the skill stops before any write and offers a CSV import instead) |
 
-Semua script hanya membaca/menulis file lokal; tidak ada panggilan jaringan selain lewat MCP yang Anda hubungkan sendiri.
+All scripts only read and write local files; there are no network calls except through an MCP connection you set up yourself.
 
-## Contoh alur
+## Example prompts
 
 ```text
-"Bantu saya susun URS untuk program loyalty baru"                    → urs-writer-docs
-"Buatkan PRD dari URS ini"                                           → prd-writer-docs
-"Buatkan handover dan prompt prototype untuk tim Design"             → handover-design-prototype
-"Buat prototype baru untuk alur checkout"                            → prototype-starter
-"Buatkan handback prototype ini untuk PM"                            → check-prototype-review
-"Susun tracking plan GA4 dari handback dan PRD"                      → tracking-plan-docs
-"Breakdown PRD ini jadi tiket Epic, Story, Subtask"                  → ticket-breakdown-docs
-"Dry run publish tiket ini ke Jira project ABC"                      → jira-ticket-publisher
-"Buatkan test case UAT dari PRD dan prototype ini"                   → uat-testcase-docs
+"Help me write a URS for a new loyalty program"                      → urs-writer-docs
+"Create a PRD from this URS"                                         → prd-writer-docs
+"Prepare the design handover and prototype prompt"                   → handover-design-prototype
+"Start a new prototype for the checkout flow"                        → prototype-starter
+"Create a handback of this prototype for the PM"                     → check-prototype-review
+"Build a GA4 tracking plan from the handback and PRD"                → tracking-plan-docs
+"Break this PRD down into Epic, Story, and Subtask tickets"          → ticket-breakdown-docs
+"Dry run publishing these tickets to Jira project ABC"               → jira-ticket-publisher
+"Write UAT test cases from this PRD and prototype"                   → uat-testcase-docs
 ```
 
-Semua output tersimpan di folder `product-docs/` project Anda.
+Prompts can be in English or Indonesian. All outputs are saved to your project's `product-docs/` folder.
 
-## Prinsip yang dipakai semua skill
+## Principles shared by every skill
 
-- **Grounded, tanpa halusinasi:** angka, aturan bisnis, nama sistem/vendor hanya dari dokumen atau jawaban user; yang belum pasti ditandai `[TBD]` / `[cek PM]`.
-- **Discovery bertahap + review sebelum generate:** setiap skill menampilkan ringkasan dan meminta konfirmasi sebelum menulis file.
-- **Traceability:** ID dari skill sebelumnya dipakai ulang, bukan dibuat ulang.
-- **Validasi otomatis:** script memeriksa format, kelengkapan, coverage, dan aturan (misalnya batas nama event GA4, hierarki tiket, kredensial di test data).
-- **Aman untuk tool eksternal:** `jira-ticket-publisher` default ke dry run, wajib approval eksplisit, anti-duplikat, dan tidak pernah menghapus issue.
+- **Grounded, no hallucination:** numbers, business rules, and system or vendor names come only from your documents or answers; anything unconfirmed is marked `[TBD]` / `[cek PM]`.
+- **Step-by-step discovery, review before generating:** each skill shows a summary and asks for confirmation before writing files.
+- **Traceability:** IDs from earlier skills are reused, never re-invented.
+- **Automatic validation:** scripts check format, completeness, coverage, and rules (for example GA4 event-name limits, ticket hierarchy, credentials in test data).
+- **Safe with external tools:** `jira-ticket-publisher` defaults to a dry run, requires explicit approval, prevents duplicates, and never deletes issues.
 
-## Kustomisasi
+## Customization
 
-| Ingin mengubah | Caranya |
+| To change | How |
 |---|---|
-| Folder output | Ganti `product-docs/` di `SKILL.md` dan file `references/` skill terkait |
-| Header form UAT sesuai organisasi | Taruh form Anda sebagai `skills/uat-testcase-docs/assets/uat-form-template.xlsx` (sheet `Summary` + `TC_TEMPLATE`) atau logo sebagai `assets/logo.png` |
-| Template PRD/URS mengikuti form perusahaan | Ubah `references/*-template.md`; bila nomor section PRD berubah, sesuaikan juga rujukan `PRD §…` di skill tiket, tracking plan, dan UAT |
-| Konvensi nama event GA4 | `skills/tracking-plan-docs/references/naming-rules.md` |
-| Aktivitas standar PM/Design di tiket | `skills/ticket-breakdown-docs/references/standard-activities.md` |
+| Output folder | Replace `product-docs/` in the skill's `SKILL.md` and `references/` files |
+| UAT form header for your organization | Add your form as `skills/uat-testcase-docs/assets/uat-form-template.xlsx` (sheets `Summary` + `TC_TEMPLATE`) or a logo as `assets/logo.png` |
+| PRD/URS template to match your company form | Edit `references/*-template.md`; if PRD section numbers change, update the `PRD §…` references in the ticket, tracking plan, and UAT skills too |
+| GA4 event naming conventions | `skills/tracking-plan-docs/references/naming-rules.md` |
+| Standard PM/Design activities in tickets | `skills/ticket-breakdown-docs/references/standard-activities.md` |
 
-## Batasan
+## Limitations
 
-- Instruksi skill ditulis dalam Bahasa Indonesia.
-- Output adalah draft kerja; tetap perlu review PM, Engineering, QA, dan pemilik bisnis.
-- `jira-ticket-publisher` baru diuji pada level validasi lokal; skenario yang menyentuh Jira di folder `tests/`-nya bertanda **SIMULASI**. Jalankan acceptance checklist-nya di project Jira sandbox sebelum produksi.
-- Perilaku skill bergantung pada kemampuan platform (eksekusi kode, akses file, connector).
+- Skill instructions and generated documents are in Bahasa Indonesia.
+- Outputs are working drafts; they still need review by PM, Engineering, QA, and the business owner.
+- `jira-ticket-publisher` has been tested at the local-validation level; scenarios in its `tests/` folder that touch Jira are labeled **SIMULASI** (simulated). Run its acceptance checklist on a sandbox Jira project before using it in production.
+- Skill behavior depends on the platform's capabilities (code execution, file access, connectors).
 
-## Struktur repo
+## Repository structure
 
 ```text
 product-management-skills/
@@ -121,10 +121,10 @@ product-management-skills/
     └── jira-ticket-publisher/
 ```
 
-## Kontribusi
+## Contributing
 
-Issue dan pull request dipersilakan. Saat mengubah satu skill, cek skill lain yang membaca output-nya (misalnya nomor section PRD dirujuk oleh skill tiket, tracking, dan UAT), dan jalankan script validasi skill tersebut pada contoh sebelum mengirim PR.
+Issues and pull requests are welcome. When you change a skill, check the skills that read its output (for example, PRD section numbers are referenced by the ticket, tracking plan, and UAT skills), and run that skill's validation script on the example before opening a PR.
 
-## Lisensi
+## License
 
 [MIT](LICENSE)

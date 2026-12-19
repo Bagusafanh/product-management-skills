@@ -9,7 +9,7 @@
 </defs>
 <rect width="2010" height="1090" fill="#FFFFFF"/>
 <text x="40" y="62" font-family="Inter, DejaVu Sans, sans-serif" font-size="32" font-weight="700" fill="#102A43" text-anchor="start" >Product Management Skills — Workflow</text>
-<text x="40" y="96" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#52606D" text-anchor="start" >Dari kebutuhan bisnis sampai testing UAT: setiap skill memakai output skill sebelumnya sebagai input (ID tetap terhubung: UR → PR/BR → SCR/ELM → EV → Story → Jira issue → TC).</text>
+<text x="40" y="96" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#52606D" text-anchor="start" >From business requirements to UAT: each skill uses the previous skill&#x27;s output as its input (IDs stay linked: UR → PR/BR → SCR/ELM → EV → Story → Jira issue → TC).</text>
 <rect x="30" y="140" width="1950" height="330" rx="14" fill="#EEF6F5" stroke="#2F8F83" stroke-opacity="0.35"/>
 <rect x="30" y="140" width="130" height="330" rx="14" fill="#2F8F83" fill-opacity="0.12"/>
 <text x="95" y="300.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#2F8F83" text-anchor="middle" >Product</text>
@@ -26,7 +26,8 @@
 <circle cx="214" cy="239.0" r="14" fill="#2F8F83"/>
 <text x="214" y="244.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
 <text x="236" y="244.0" font-family="DejaVu Sans Mono, monospace" font-size="13.0" font-weight="700" fill="#102A43" text-anchor="start" >/urs-writer-docs</text>
-<text x="204" y="273.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Discovery kebutuhan bisnis</text>
+<text x="204" y="273.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Business requirements</text>
+<text x="204" y="292.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >discovery</text>
 <line x1="204" y1="311.0" x2="408" y2="311.0" stroke="#D9E2EC"/>
 <text x="204" y="327.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#2F8F83" text-anchor="start" letter-spacing="1">OUTPUT</text>
 <text x="204" y="346.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >URS (.md + .docx)</text>
@@ -39,14 +40,14 @@
 <line x1="460" y1="311.0" x2="664" y2="311.0" stroke="#D9E2EC"/>
 <text x="460" y="327.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#2F8F83" text-anchor="start" letter-spacing="1">OUTPUT</text>
 <text x="460" y="346.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >PRD (.md + .docx)</text>
-<text x="460" y="363.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >+ flowchart Mermaid</text>
+<text x="460" y="363.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >+ Mermaid flowcharts</text>
 <text x="460" y="380.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >PROJECT-SUMMARY.md</text>
 <rect x="702" y="207.0" width="232" height="196" rx="12" fill="#FFFFFF" stroke="#2F8F83" stroke-width="1.6" filter="url(#sh)"/>
 <rect x="702" y="207.0" width="232" height="6" rx="3" fill="#2F8F83"/>
 <circle cx="726" cy="239.0" r="14" fill="#2F8F83"/>
 <text x="726" y="244.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >3</text>
 <text x="748" y="244.0" font-family="DejaVu Sans Mono, monospace" font-size="10.970996216897857" font-weight="700" fill="#102A43" text-anchor="start" >/handover-design-prototype</text>
-<text x="716" y="273.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Brief &amp; prompt untuk Design</text>
+<text x="716" y="273.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Brief &amp; prompt for Design</text>
 <line x1="716" y1="311.0" x2="920" y2="311.0" stroke="#D9E2EC"/>
 <text x="716" y="327.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#2F8F83" text-anchor="start" letter-spacing="1">OUTPUT</text>
 <text x="716" y="346.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >HANDOVER.md</text>
@@ -56,17 +57,18 @@
 <circle cx="982" cy="559.0" r="14" fill="#7A5BB5"/>
 <text x="982" y="564.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >4</text>
 <text x="1004" y="564.0" font-family="DejaVu Sans Mono, monospace" font-size="13.0" font-weight="700" fill="#102A43" text-anchor="start" >/prototype-starter</text>
-<text x="972" y="593.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Bangun prototype interaktif</text>
+<text x="972" y="593.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Build an interactive</text>
+<text x="972" y="612.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >prototype</text>
 <line x1="972" y1="631.0" x2="1176" y2="631.0" stroke="#D9E2EC"/>
 <text x="972" y="647.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#7A5BB5" text-anchor="start" letter-spacing="1">OUTPUT</text>
 <text x="972" y="666.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >Prototype HTML</text>
-<text x="972" y="683.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >(flow, skenario demo, reset)</text>
+<text x="972" y="683.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >(flows, demo scenarios, reset)</text>
 <rect x="1214" y="527.0" width="232" height="196" rx="12" fill="#FFFFFF" stroke="#7A5BB5" stroke-width="1.6" filter="url(#sh)"/>
 <rect x="1214" y="527.0" width="232" height="6" rx="3" fill="#7A5BB5"/>
 <circle cx="1238" cy="559.0" r="14" fill="#7A5BB5"/>
 <text x="1238" y="564.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >5</text>
 <text x="1260" y="564.0" font-family="DejaVu Sans Mono, monospace" font-size="12.401995723449751" font-weight="700" fill="#102A43" text-anchor="start" >/check-prototype-review</text>
-<text x="1228" y="593.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Dokumentasikan hasil</text>
+<text x="1228" y="593.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Document the finished</text>
 <text x="1228" y="612.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >prototype</text>
 <line x1="1228" y1="631.0" x2="1432" y2="631.0" stroke="#D9E2EC"/>
 <text x="1228" y="647.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#7A5BB5" text-anchor="start" letter-spacing="1">OUTPUT</text>
@@ -77,7 +79,7 @@
 <circle cx="1494" cy="239.0" r="14" fill="#2F8F83"/>
 <text x="1494" y="244.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >6</text>
 <text x="1516" y="244.0" font-family="DejaVu Sans Mono, monospace" font-size="13.0" font-weight="700" fill="#102A43" text-anchor="start" >/tracking-plan-docs</text>
-<text x="1484" y="273.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Event GA4 + spec GTM</text>
+<text x="1484" y="273.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >GA4 events + GTM spec</text>
 <line x1="1484" y1="311.0" x2="1688" y2="311.0" stroke="#D9E2EC"/>
 <text x="1484" y="327.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#2F8F83" text-anchor="start" letter-spacing="1">OUTPUT</text>
 <text x="1484" y="346.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >TRACKING-PLAN</text>
@@ -97,11 +99,11 @@
 <circle cx="214" cy="828" r="14" fill="#C9772E"/>
 <text x="214" y="833" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >9</text>
 <text x="236" y="833" font-family="DejaVu Sans Mono, monospace" font-size="12.965722801788376" font-weight="700" fill="#102A43" text-anchor="start" >/jira-ticket-publisher</text>
-<text x="204" y="862" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Publish tiket ke Jira via</text>
+<text x="204" y="862" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Publish tickets to Jira via</text>
 <text x="204" y="881" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Atlassian MCP</text>
 <line x1="204" y1="900" x2="408" y2="900" stroke="#D9E2EC"/>
 <text x="204" y="916" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#C9772E" text-anchor="start" letter-spacing="1">OUTPUT</text>
-<text x="204" y="935" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >Epic · Story · Subtask di Jira</text>
+<text x="204" y="935" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >Epic · Story · Subtask in Jira</text>
 <text x="204" y="952" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >JIRA-PUBLISH-REPORT.md</text>
 <text x="204" y="969" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >MANIFEST.json (resume)</text>
 <rect x="1184" y="796" width="232" height="196" rx="12" fill="#FFFFFF" stroke="#C9772E" stroke-width="1.6" filter="url(#sh)"/>
@@ -109,30 +111,30 @@
 <circle cx="1208" cy="828" r="14" fill="#C9772E"/>
 <text x="1208" y="833" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >8</text>
 <text x="1230" y="833" font-family="DejaVu Sans Mono, monospace" font-size="13.0" font-weight="700" fill="#102A43" text-anchor="start" >/uat-testcase-docs</text>
-<text x="1198" y="862" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Test case Positive &amp;</text>
-<text x="1198" y="881" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Negative per flow</text>
+<text x="1198" y="862" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >Positive &amp; negative test</text>
+<text x="1198" y="881" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#243B53" text-anchor="start" >cases per flow</text>
 <line x1="1198" y1="900" x2="1402" y2="900" stroke="#D9E2EC"/>
 <text x="1198" y="916" font-family="Inter, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#C9772E" text-anchor="start" letter-spacing="1">OUTPUT</text>
 <text x="1198" y="935" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >UAT form (.xlsx)</text>
-<text x="1198" y="952" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >Flow Coverage · Gap Perilaku</text>
-<text x="1198" y="969" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >--recap hasil testing</text>
+<text x="1198" y="952" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >Flow coverage · behavior gaps</text>
+<text x="1198" y="969" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="start" >--recap test results</text>
 <path d="M424,305.0 L443,305.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <path d="M680,305.0 L699,305.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <path d="M936,305.0 L946.0,305.0 L946.0,625.0 L955,625.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <path d="M1192,625.0 L1211,625.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <rect x="1220" y="246.0" width="220" height="118" rx="12" fill="#FFFFFF" stroke="#2F8F83" stroke-width="1.6" stroke-dasharray="6 4"/>
 <text x="1330.0" y="276.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#102A43" text-anchor="middle" >Review PM &amp; Business Owner</text>
-<text x="1330.0" y="300.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >Putuskan Design Findings,</text>
-<text x="1330.0" y="318.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >finalkan nilai dummy &amp; [TBD]</text>
-<text x="1330.0" y="344.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#2F8F83" text-anchor="middle" >→ revisi PRD ke v0.2</text>
+<text x="1330.0" y="300.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >Decide on design findings,</text>
+<text x="1330.0" y="318.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >finalize dummy values &amp; [TBD]</text>
+<text x="1330.0" y="344.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#2F8F83" text-anchor="middle" >→ revise PRD to v0.2</text>
 <path d="M1330.0,525.0 L1330.0,367.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <path d="M1260,245.0 L1260,154 L562.0,154 L562.0,204.0" fill="none" stroke="#2F8F83" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrLoop)"/>
-<text x="911.0" y="149" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#2F8F83" text-anchor="middle" >revisi PRD v0.2 (prd-writer-docs, mode revisi)</text>
+<text x="911.0" y="149" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#2F8F83" text-anchor="middle" >PRD v0.2 revision (prd-writer-docs, revision mode)</text>
 <path d="M1442,305.0 L1467,305.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <path d="M1704,305.0 L1723,305.0" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#arr)"/>
 <rect x="452" y="848" width="214" height="94" rx="10" fill="#FFFFFF" stroke="#C9772E" stroke-width="1.4"/>
 <text x="559.0" y="888" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#102A43" text-anchor="middle" >Grooming</text>
-<text x="559.0" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >estimasi &amp; refine</text>
+<text x="559.0" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >estimate &amp; refine</text>
 <path d="M424,895.0 L449,895.0" fill="none" stroke="#C9772E" stroke-width="2" marker-end="url(#arr)"/>
 <rect x="696" y="848" width="214" height="94" rx="10" fill="#FFFFFF" stroke="#C9772E" stroke-width="1.4"/>
 <text x="803.0" y="901" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#102A43" text-anchor="middle" >Sprint planning</text>
@@ -144,15 +146,15 @@
 <path d="M1156,895.0 L1181,895.0" fill="none" stroke="#C9772E" stroke-width="2" marker-end="url(#arr)"/>
 <rect x="1446" y="848" width="214" height="94" rx="10" fill="#FFFFFF" stroke="#C9772E" stroke-width="1.4"/>
 <text x="1553.0" y="888" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#102A43" text-anchor="middle" >Testing SIT → UAT</text>
-<text x="1553.0" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >QA dulu, lalu business user</text>
+<text x="1553.0" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >QA first, then business users</text>
 <path d="M1418,895.0 L1443,895.0" fill="none" stroke="#C9772E" stroke-width="2" marker-end="url(#arr)"/>
 <rect x="1690" y="848" width="214" height="94" rx="10" fill="#FFFFFF" stroke="#C9772E" stroke-width="1.4"/>
 <text x="1797.0" y="888" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#102A43" text-anchor="middle" >Release</text>
-<text x="1797.0" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >go / no-go dari PRD</text>
+<text x="1797.0" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#334E68" text-anchor="middle" >go / no-go against the PRD</text>
 <path d="M1662,895.0 L1687,895.0" fill="none" stroke="#C9772E" stroke-width="2" marker-end="url(#arr)"/>
 <text x="306.0" y="1010" font-family="Inter, DejaVu Sans, sans-serif" font-size="11.5" font-weight="600" fill="#C9772E" text-anchor="middle" >dry run → approval → publish → verify</text>
 <text x="1300.0" y="1010" font-family="Inter, DejaVu Sans, sans-serif" font-size="11.5" font-weight="600" fill="#C9772E" text-anchor="middle" >input: PRD + prototype + HANDBACK + TICKETS + TRACKING</text>
 <path d="M1842.0,405.0 L1842.0,772 L306.0,772 L306.0,793" fill="none" stroke="#C9772E" stroke-width="2" marker-end="url(#arr)"/>
-<text x="1834.0" y="765" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#C9772E" text-anchor="end" >TICKETS yang sudah disetujui → Jira (fallback: import CSV manual)</text>
-<text x="40" y="1072" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#7B8794" text-anchor="start" >Folder output: product-docs/  ·  Panah putus-putus = loop revisi  ·  Skill 1–3, 6–7, 9: PM  ·  4–5: Designer  ·  8: PM / QA</text>
+<text x="1834.0" y="765" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="600" fill="#C9772E" text-anchor="end" >Approved TICKETS → Jira (fallback: manual CSV import)</text>
+<text x="40" y="1072" font-family="Inter, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#7B8794" text-anchor="start" >Output folder: product-docs/  ·  Dashed arrow = revision loop  ·  Skill 1–3, 6–7, 9: PM  ·  4–5: Designer  ·  8: PM / QA</text>
 </svg>
