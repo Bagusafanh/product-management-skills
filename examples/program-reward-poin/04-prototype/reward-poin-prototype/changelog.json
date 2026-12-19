@@ -1,0 +1,24 @@
+{
+  "currentVersion": "1.1.0",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-10",
+      "title": "Konfirmasi tukar sebagai bottom sheet",
+      "changes": [
+        "DF-01: konfirmasi tukar dipindah dari layar terpisah (SCR-04) menjadi bottom sheet di Detail Reward.",
+        "Menambah skenario Gagal lalu Coba Lagi (DEMO-05) dengan pencegahan tukar ganda.",
+        "Menambah Mode Spec untuk label SCR/PR/BR/DF."
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-08",
+      "title": "Prototype awal Program Reward Poin",
+      "changes": [
+        "Home dengan kartu poin, Katalog Reward, Detail Reward, Voucher Berhasil, dan Voucher Saya.",
+        "Skenario demo DEMO-01 s.d. DEMO-04 dan DEMO-06 dengan data fiktif."
+      ]
+    }
+  ]
+}

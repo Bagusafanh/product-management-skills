@@ -1,0 +1,28 @@
+{
+  "title": "Program Reward Poin — TokoContoh",
+  "description": "Pilih flow, lalu skenario demo. Semua data fiktif; nilai bertanda * adalah contoh. Belum diputuskan: batas penukaran harian (BR-002, dummy 3*).",
+  "prototypeUrl": "/prototype/",
+  "flows": [
+    {
+      "id": "tukar-poin",
+      "name": "Tukar poin dari katalog",
+      "description": "Home → Katalog → Detail → konfirmasi (bottom sheet) → voucher.",
+      "scenarios": [
+        {"id": "new", "name": "DEMO-01 · Tukar berhasil", "description": "Saldo 12.500* poin, stok tersedia."},
+        {"id": "insufficient", "name": "DEMO-02 · Poin tidak cukup", "description": "Saldo 3.000* poin; tombol tukar nonaktif."},
+        {"id": "out-of-stock", "name": "DEMO-03 · Stok habis saat konfirmasi", "description": "Reward habis saat ditukar; poin tidak berkurang."},
+        {"id": "limit", "name": "DEMO-04 · Batas harian tercapai", "description": "Sudah 3* kali menukar hari ini."},
+        {"id": "error", "name": "DEMO-05 · Gagal lalu coba lagi", "description": "Percobaan pertama gagal (simulasi jaringan), Coba Lagi berhasil tanpa dobel."}
+      ]
+    },
+    {
+      "id": "voucher-saya",
+      "name": "Voucher Saya",
+      "description": "Daftar voucher dan statusnya.",
+      "scenarios": [
+        {"id": "returning", "name": "Punya voucher", "description": "Voucher aktif, dipakai, dan kedaluwarsa."},
+        {"id": "empty", "name": "DEMO-06 · Belum ada voucher", "description": "Empty state dengan ajakan ke katalog."}
+      ]
+    }
+  ]
+}

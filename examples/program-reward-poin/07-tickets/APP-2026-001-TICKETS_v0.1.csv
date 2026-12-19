@@ -1,0 +1,63 @@
+Issue ID,Parent,Ticket Ref,Parent Ref,Issue Type,Summary,Description,Acceptance Criteria,Role,Priority,Labels,Status,Platform,Links,Depends On
+1,,EP-01,,Epic,Program Reward Poin,"Member dapat melihat saldo poin dan menukarnya dengan voucher belanja langsung di aplikasi dan web m-site, untuk menaikkan repeat purchase 30 hari dari 18% menjadi 24%. Scope MVP: kartu saldo, katalog reward, tukar poin, dan Voucher Saya. Dokumen: URS v0.2, PRD v0.2, prototype v1.1.0, tracking plan v0.1.",,,High,reward-poin mvp,To Do,,"APP-2026-001-PRD, APP-2026-001-URS",
+2,1,ST-01,EP-01,Story,"[PM] Discovery, dokumentasi & delivery",Aktivitas Product Manager sepanjang SDLC inisiatif ini.,,PM,Medium,reward-poin pm,In Progress,,,
+7,1,ST-02,EP-01,Story,[Design] Design & prototype,Aktivitas Design dari handover sampai dukungan implementasi.,,Design,Medium,reward-poin design,In Progress,,,
+11,1,ST-03,EP-01,Story,Lihat saldo poin dan katalog reward,"As a member, I want to see my point balance and the rewards I can redeem, so that I know what I can get from my points.
+
+Notes:
+Prototype SCR-01, SCR-02. Harga poin di prototype masih dummy (5.000*, 10.000*, 20.000*).","- AC1. Given member sudah login, when membuka Home, then kartu poin menampilkan saldo terbaru dari Loyalty Engine.
+- AC2. Given member membuka Katalog Reward, when data termuat, then setiap reward menampilkan nama dan harga poin dari CMS Promo.
+- AC3. Given stok sebuah reward 0, when katalog tampil, then reward ditandai ""Habis"" dan tidak bisa dipilih.
+- AC4. Given katalog tampil, when data termuat, then event view_item_list terkirim.",,High,reward-poin mvp,To Do,"Web, App","PR-001, PR-002, BR-004, BR-005, BR-006, SCR-01, SCR-02","Loyalty Engine API saldo, CMS Promo"
+16,1,ST-04,EP-01,Story,Tukar poin dengan voucher,"As a member, I want to exchange my points for a shopping voucher, so that I get a discount on my next purchase.
+
+Notes:
+Konfirmasi berupa bottom sheet di Detail Reward (DF-01). Poin dipotong setelah voucher terbit (BR-001).","- AC1. Given saldo cukup, when member menekan ""Tukar Poin"", then bottom sheet konfirmasi terbuka dengan harga poin dan sisa saldo.
+- AC2. Given saldo kurang dari harga reward, when Detail Reward tampil, then tombol nonaktif bertuliskan ""Poin kurang <n>"".
+- AC3. Given member menekan ""Tukar Sekarang"", when voucher berhasil terbit, then poin dipotong, layar Voucher Berhasil tampil dengan masa berlaku 30 hari, dan event spend_virtual_currency terkirim sekali.
+- AC4. Given stok habis saat konfirmasi, when penukaran diproses, then pesan habis tampil dan poin tidak berkurang.
+- AC5. Given proses penukaran berjalan, when member menekan tombol lagi, then tidak ada penukaran ganda.",,High,reward-poin mvp,To Do,"Web, App","PR-003, BR-001, BR-003, BR-004, BR-005, SCR-03, SCR-05, DF-01","ST-03, Promo Engine API voucher"
+21,1,ST-05,EP-01,Story,Tangani batas harian dan kegagalan penukaran,"As a member, I want clear information when my redemption cannot be processed, so that I know my points are safe and what to do next.
+
+Notes:
+Nilai batas harian [TBD] (dummy 3* di prototype), menunggu ST-01-PM3.","- AC1. Given member sudah mencapai batas harian, when menekan ""Tukar Sekarang"", then pesan batas harian tampil dan poin tidak berkurang.
+- AC2. Given terjadi gangguan jaringan atau sistem, when penukaran diproses, then pesan gagal dan tombol ""Coba Lagi"" tampil, poin tidak berkurang.
+- AC3. Given member menekan ""Coba Lagi"", when penukaran berhasil, then hanya satu voucher yang terbit.
+- AC4. Given penukaran gagal, when pesan tampil, then event reward_redeem_failed terkirim dengan error_type yang sesuai.",,High,reward-poin mvp,To Do,"Web, App","PR-003, BR-001, BR-002, SCR-03, ST-03-04, ST-03-05","ST-04, ST-01-PM3"
+26,1,ST-06,EP-01,Story,Lihat Voucher Saya,"As a member, I want to see all vouchers I have redeemed, so that I can use them before they expire.","- AC1. Given member punya voucher, when membuka Voucher Saya, then daftar tampil dengan status Aktif, Dipakai, atau Kedaluwarsa.
+- AC2. Given member belum punya voucher, when membuka Voucher Saya, then empty state dan tombol ""Lihat Katalog"" tampil.
+- AC3. Given voucher melewati 30 hari, when daftar tampil, then status voucher Kedaluwarsa.",,Medium,reward-poin mvp,To Do,"Web, App","PR-004, BR-003, SCR-06",ST-04
+3,2,ST-01-PM1,ST-01,Sub-task,[PM] Susun URS dan PRD,URS v0.2 dan PRD v0.2 disetujui stakeholder.,,PM,Medium,,Done,,"APP-2026-001-URS, APP-2026-001-PRD",
+4,2,ST-01-PM2,ST-01,Sub-task,[PM] Tracking plan GA4,"Tracking plan v0.1 berisi 6 event, spec dataLayer, dan konfigurasi GTM.",,PM,Medium,,Done,,APP-2026-001-TRACKING-PLAN,
+5,2,ST-01-PM3,ST-01,Sub-task,[PM] Putuskan nilai batas harian (BR-002),Tetapkan nilai final batas penukaran per hari bersama tim Promo; update PRD dan tiket ST-05.,,PM,Medium,,To Do,,BR-002,
+6,2,ST-01-PM4,ST-01,Sub-task,[PM] UAT sign-off dan go-live,"Jalankan UAT bersama user, kumpulkan sign-off, dan koordinasikan rilis bertahap.",,PM,Medium,,To Do,,APP-2026-001-UAT,
+8,7,ST-02-DS1,ST-02,Sub-task,[Design] Prototype end-to-end,Prototype v1.1.0 dengan 6 skenario demo berjalan.,,Design,Medium,,Done,,APP-2026-001-HANDOVER,
+9,7,ST-02-DS2,ST-02,Sub-task,[Design] Handback ke PM,"Handback berisi 13 interaksi ber-ELM-ID, 9 state, dan Change Log DF-01/DF-02.",,Design,Medium,,Done,,APP-2026-001-PROTOTYPE-HANDBACK,
+10,7,ST-02-DS3,ST-02,Sub-task,[Design] Design review saat implementasi,Review hasil build Web dan App terhadap prototype sebelum QA.,,Design,Medium,,To Do,,,
+12,11,ST-03-BE,ST-03,Sub-task,[BE] API saldo dan katalog reward,"Endpoint saldo (proxy Loyalty Engine, real-time) dan daftar reward (CMS Promo) dengan harga poin dan stok.
+
+Checklist:
+- [ ] Saldo real-time tanpa cache lama
+- [ ] Stok 0 dikirim sebagai status habis
+- [ ] Error handling bila Loyalty Engine tidak merespons",,Backend,High,,To Do,,"BR-004, BR-005, BR-006, PRD §7.2",
+13,11,ST-03-FEW,ST-03,Sub-task,[FE Web] Kartu poin dan katalog (m-site),"Kartu poin di Home, halaman katalog, badge ""Habis"", dan push dataLayer view_item_list.",,Frontend Web,High,,To Do,,"SCR-01, SCR-02, ELM-01-01, ELM-02-02, EV-01, EV-02",
+14,11,ST-03-FEA,ST-03,Sub-task,[FE App] Kartu poin dan katalog,"Kartu poin di Home, layar katalog, badge ""Habis"", dan event Firebase view_item_list.",,Frontend App,High,,To Do,,"SCR-01, SCR-02, ELM-01-01, ELM-02-02, EV-01, EV-02",
+15,11,ST-03-QA,ST-03,Sub-task,[QA] Uji saldo dan katalog,"Uji AC1–AC4 di Web m-site, Android, dan iOS; verifikasi event di DebugView.",,QA,High,,To Do,,"AC1–AC4, EV-02",
+17,16,ST-04-BE,ST-04,Sub-task,[BE] API penukaran poin,"Urutan: cek saldo & stok → terbitkan voucher di Promo Engine → potong poin di Loyalty Engine. Idempotency key per penukaran.
+
+Checklist:
+- [ ] Idempotency key mencegah voucher ganda
+- [ ] Rollback bila potong poin gagal
+- [ ] Error code: out_of_stock, insufficient_points",,Backend,High,,To Do,,"BR-001, BR-003, BR-005, PRD §7.2",
+18,16,ST-04-FEW,ST-04,Sub-task,[FE Web] Detail reward dan bottom sheet tukar (m-site),"Detail reward, state poin kurang, bottom sheet konfirmasi, loading, layar sukses, dan push dataLayer.",,Frontend Web,High,,To Do,,"SCR-03, SCR-05, ELM-03-02, ELM-03-03, ELM-03-04, EV-03, EV-04, EV-05",
+19,16,ST-04-FEA,ST-04,Sub-task,[FE App] Detail reward dan bottom sheet tukar,"Sama dengan Web, memakai komponen bottom sheet native dan event Firebase.",,Frontend App,High,,To Do,,"SCR-03, SCR-05, ELM-03-02, ELM-03-03, ELM-03-04, EV-03, EV-04, EV-05",
+20,16,ST-04-QA,ST-04,Sub-task,[QA] Uji alur tukar poin,"Uji happy path, poin kurang, stok habis, double tap; verifikasi saldo di Loyalty Engine dan event terkirim sekali.",,QA,High,,To Do,,"AC1–AC5, EV-03, EV-04, EV-05",
+22,21,ST-05-BE,ST-05,Sub-task,[BE] Batas harian dan penanganan gagal,"Counter penukaran per member per hari (zona waktu WIB), error code daily_limit, dan timeout handling ke Promo Engine.",,Backend,High,,To Do,,"BR-001, BR-002",
+23,21,ST-05-FEW,ST-05,Sub-task,[FE Web] State batas harian dan gagal (m-site),"Pesan batas harian, pesan gagal, tombol ""Coba Lagi"" dan ""Tutup"", push reward_redeem_failed.",,Frontend Web,High,,To Do,,"ST-03-04, ST-03-05, ELM-03-05, ELM-03-06, EV-06",
+24,21,ST-05-FEA,ST-05,Sub-task,[FE App] State batas harian dan gagal,"Sama dengan Web, termasuk penanganan offline perangkat.",,Frontend App,High,,To Do,,"ST-03-04, ST-03-05, ELM-03-05, ELM-03-06, EV-06",
+25,21,ST-05-QA,ST-05,Sub-task,[QA] Uji batas harian dan kegagalan,"Uji batas harian, simulasi gangguan jaringan, retry, dan pergantian hari.",,QA,High,,To Do,,"AC1–AC4, EV-06",
+27,26,ST-06-BE,ST-06,Sub-task,[BE] API daftar voucher member,Daftar voucher dari Promo Engine dengan status dan tanggal kedaluwarsa.,,Backend,Medium,,To Do,,"BR-003, PRD §7.2",
+28,26,ST-06-FEW,ST-06,Sub-task,[FE Web] Halaman Voucher Saya (m-site),,,Frontend Web,Medium,,To Do,,"SCR-06, ELM-06-01, EV-01",
+29,26,ST-06-FEA,ST-06,Sub-task,[FE App] Layar Voucher Saya,,,Frontend App,Medium,,To Do,,"SCR-06, ELM-06-01, EV-01",
+30,26,ST-06-QA,ST-06,Sub-task,[QA] Uji Voucher Saya,"Uji daftar, tiga status, empty state, dan voucher kedaluwarsa.",,QA,Medium,,To Do,,AC1–AC3,
+31,26,ST-06-QA2,ST-06,Sub-task,[QA] Regresi end-to-end dan tracking,"Regresi alur penuh dari Home sampai Voucher Saya, dan QA checklist tracking plan §10.",,QA,Medium,,To Do,,"EV-01, EV-02, EV-03, EV-04, EV-05, EV-06",
